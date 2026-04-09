@@ -21,3 +21,7 @@ Tools used:
   - NumPy
   - SciPy
   - Seaborn
+
+
+Video presentation (in Slovak):
+https://youtu.be/c-oIewL5nZg
